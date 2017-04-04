@@ -1,7 +1,7 @@
-Group name:W.W.A. </br>
-project name:Zig-C </br>
-members: Livja Papuciu, Noel Boçi, Megi Bezhani, Urim Ahmetaj, Eixhan Gruja </br>
-date:28/03/2017
+Group name:W.W.A. <br/>
+project name:Zig-C <br/>
+members: Livja Papuciu, Noel Boçi, Megi Bezhani, Urim Ahmetaj, Eixhan Gruja <br/>
+date:28/03/2017 <br/>
 
 
 Decisions Made:
