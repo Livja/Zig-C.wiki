@@ -1,7 +1,31 @@
+<strong>
+Date: 04/04/2017 </strong>
+
+Topics Discussed: 
+
+ We discussed and decided to carry out the GIZ-SARED project. We contacted this company and got more exact information on their operations. 
+Some of the main points of this discussion was about the nature of the software and work allocation.  Also a discussion took place about the design of the desktop application.
+
+
+
+Decisions Made:
+
+We decided, due to the nature of the project to make a dual platform, both desktop and mobile application. Since the Giz project is divided in regions, the mobile application will be used by the regional coordinators and the desktop application mainly by the central office. The initial design for the desktop application.
+
+Work done by each member:
+
+Eixhan Gruja provided the initial design for the application via Photoshop.
+Noel Boçi  contacted the firm and a manager that will be interviewed to understand the firms necessities.
+Livja Papuciu, Megi Bezhani,Urim Ahmetaj researched the programming language that we can use in order to make it easier for us to develop.We decided on Android Studio and to use Java Programming or C#.
+
+
+
+
 Group name:W.W.A. <br/>
 project name:Zig-C <br/>
 members: Livja Papuciu, Noel Boçi, Megi Bezhani, Urim Ahmetaj, Eixhan Gruja <br/>
-date:28/03/2017 <br/>
+<strong>
+date:28/03/2017 <br/></strong>
 
 
 Decisions Made:
