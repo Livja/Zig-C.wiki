@@ -1,4 +1,56 @@
 <strong>
+Date: 11/04/2017 </strong>
+Topics Discussed:
+
+In this session we disscused about user stories, sketching and use cases. We gave some opinions about how to design the desktop application and also the mobile application. We made the first activity diagram, how the work should be divided into specific department. First sketching design were created for the log in page and the layout of the application.
+
+
+Decisions Made:
+
+We are going to start the design face and come up the final free hand sketches. Next we are going to make the design in Scene-builder for each phase of the desktop applicant and build a more accurate activity diagram.
+
+
+Tasks Assigned:
+
+Eixhan Gruja- is doing to use the scene-builder to create the first sketch of the layout .
+Noel Boçi - is going to create the use cases and activity diagram.
+Urim Ahmetaj- is going to assist with the activity diagram together with Noel.
+Livja Papuciu- is taking care of the User Stories, Scenaries.
+Megi Bezhani- is going to sketch the layout design for each phase.
+
+
+
+
+<strong>
+Date: 08/04/2017 </strong>
+
+Topics Discussed:
+Today’s discussions were about the requirements specifications and the design for
+each functionality that we plan to incorporate in the software.
+
+Decisions Made:
+We decided to use the last version of eclipse, Eclipse Neon to facilitate our work. Next
+we completed most of the requirement specifications step by step. We had several
+discussions during this phase between members to decide how the application should
+work and also some brainstorming sessions to make it functional and the most userfriendly
+possible. We made some rough sketches as a result and created a more
+specific idea of how the software is going to operate.
+
+Tasks Assigned:
+Livja Papuciu- assign tasks to each of the members in order to complete the
+requirements specifications, and coordinate them.
+Noel Boci- Complete task and prepare a first design for the mobile version
+Megi Bezhani-complete tasks, talk with all members to keep up on what they’re doing
+and edit the wiki group logs
+Eixhan Gruja- complete tasks, work on design, come up with a design for the
+functionalities for the desktop application.
+Urim Ahmetaj- complete tasks
+Time, Place, and A
+
+
+
+
+<strong>
 Date: 04/04/2017 </strong>
 
 Topics Discussed: 
