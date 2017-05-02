@@ -1,4 +1,49 @@
 <strong>
+Date: 28/04/2017 </strong>
+Topics Discussed:
+
+The group focused on making each scene and their functionalities clear
+to each member on this meeting.
+
+Decisions Made:
+We now are going to work with the development of the software. We
+decided to start with designing each stage, by working parallelly in both
+platforms.
+
+Tasks Assigned:
+Noel Boci- Build the initial layout for the mobile version
+Megi Bezhani & Urim Ahmetaj & Eixhan Gruja -provide the design
+layout for each scene with scene builder
+Livja Papuciu-make the initial database for our application in
+phpmyadmin
+
+
+
+<strong>
+Date: 18/04/2017 </strong>
+Topics Discussed:
+
+We discussed how the work will continue. Now we have a clear idea of
+the features and functionalities of what we are aiming to develop. By
+defining all the cases and possible scenarios, we as a group now know
+how our application is going to work.
+
+Decisions Made:
+All new functionalities will be added and we will further continue with
+the diagrams building and make more accurate specifications about the
+application.
+
+Tasks Assigned:
+Noel Boci- Build the use cases with tables, adding specifics to make
+them more readable
+Megi Bezhani- Build use cases with actors in diagrams
+Urim Ahmetaj- Make activity diagrams with draw.io
+Eixhan Gruja -provide further design layouts with scene builder
+Livja Papuciu-make clarifications and adjustments to the requirements
+specific document
+
+
+<strong>
 Date: 11/04/2017 </strong>
 Topics Discussed:
 
