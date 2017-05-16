@@ -1,4 +1,22 @@
 <strong>
+Date: 16/05/2017 </strong>
+Topics Discussed:
+
+Today we discussed the proceeding of our project development. In this stage we have made the design layouts for the login of both the desktop and mobile version.
+
+Decisions Made:
+Group members will work in teams. One group will make the diagrams required for the requirements specification document and the other will continue working with the layouts and coding.
+
+Tasks Assigned:
+
+Team 1- Livja Papuçiu, Megi Bezhani, Urim Ahmetaj- Work on all changes that need to be made on requirements document, and make all diagrams required
+
+Team 2-Noel Boçi, Eixhan Gruja- work with developing both platforms simultaneosly and maintaining a theme for all designs.
+
+
+
+
+<strong>
 Date: 28/04/2017 </strong>
 Topics Discussed:
 
