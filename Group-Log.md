@@ -1,5 +1,6 @@
 <strong>
 Date: 16/05/2017 </strong>
+
 Topics Discussed:
 
 Today we discussed the proceeding of our project development. In this stage we have made the design layouts for the login of both the desktop and mobile version.
@@ -18,6 +19,7 @@ Team 2-Noel Boçi, Eixhan Gruja- work with developing both platforms simultaneos
 
 <strong>
 Date: 28/04/2017 </strong>
+
 Topics Discussed:
 
 The group focused on making each scene and their functionalities clear
@@ -39,6 +41,7 @@ phpmyadmin
 
 <strong>
 Date: 18/04/2017 </strong>
+
 Topics Discussed:
 
 We discussed how the work will continue. Now we have a clear idea of
@@ -63,15 +66,14 @@ specific document
 
 <strong>
 Date: 11/04/2017 </strong>
+
 Topics Discussed:
 
 In this session we disscused about user stories, sketching and use cases. We gave some opinions about how to design the desktop application and also the mobile application. We made the first activity diagram, how the work should be divided into specific department. First sketching design were created for the log in page and the layout of the application.
 
-
 Decisions Made:
 
 We are going to start the design face and come up the final free hand sketches. Next we are going to make the design in Scene-builder for each phase of the desktop applicant and build a more accurate activity diagram.
-
 
 Tasks Assigned:
 
