@@ -1,3 +1,40 @@
+
+<strong>
+Date: 30/05/2017 </strong>
+
+Topics Discussed:
+We now are in the coding and developing phase of our project. The entire team will be integrated in this phase. So we can complete this phase fast and everyone will be involved.
+
+Decisions Made:
+We decided to divide each task of the coding part between us.
+We will have another meeting soon to increase effort and make sure tasks get realized on time.
+
+Tasks Assigned:
+Noel Boci- Build the full online version for android
+Megi Bezhani- work with desktop version functions
+Urim Ahmetaj- work with desktop version functions
+Eixhan Gruja -work with desktop version front end
+Livja Papuciu- work with the desktop version back end, database built and connection
+
+
+
+<strong>
+Date: 23/05/2017 </strong>
+
+Topics Discussed:
+Now we are in the phase of developing the software and we will work mostly towards this. Also we have a few more diagrams left to finish and one or at most two members are going to take care of that.
+
+Decisions Made:
+We need to work more efficiently in order to have the software operational in time, so we have achievable goals set for every time period.
+
+Tasks Assigned:
+Noel Boci- Work with developing offline version for the android application
+Megi Bezhani- Build class diagrams
+Urim Ahmetaj- Make object diagrams
+Eixhan Gruja – work with front end, make functions to make it operative and work further with more layouts
+Livja Papuciu- work with string and maven projects, how they will be applied in the desktop version
+
+
 <strong>
 Date: 16/05/2017 </strong>
 
